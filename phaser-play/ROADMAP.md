@@ -1723,3 +1723,7 @@ O workflow `.github/workflows/deploy-pages.yml` executa `node --check` e `node s
 - **GitHub Issues / PRs** — bugs, testes e aprovações específicas
 
 Atualize este roadmap a cada entrega; só marcar um requisito como **homologado** após validação real no navegador.
+
+## Recursos adicionais de desenvolvimento — avaliação transversal (03/12/2026)
+
+Consultar o [catálogo de bibliotecas, ferramentas e assets](../additional-dev-resources.md) no planejamento de novos ciclos. Considerar as prioridades específicas deste projeto e registrar a decisão de adoção, adiamento ou rejeição com justificativa. Prototipar isoladamente, validar licença, compatibilidade, desempenho, acessibilidade, PWA offline e regressões antes de integração. Este registro não altera a ordem dos marcos vigentes, não autoriza migração de engine e não representa dependências instaladas.
